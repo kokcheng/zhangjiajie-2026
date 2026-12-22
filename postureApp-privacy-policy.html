@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Posture App</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #22c55e;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #16a34a;
+        --border: #e2e8f0;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.9rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--muted);
+    }
+    .updated {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% On-Device Processing</span>
+    <h1>Privacy Policy for Posture App</h1>
+    <p class="updated">Effective Date: December 22, 2026</p>
+
+    <p>
+      Posture App ("we", "our", or "the App") respects your privacy. This Privacy Policy explains how
+      Posture App handles camera data and device permissions when you use the Android application.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>We do not collect, store, sell, or share any personal data.</strong> Posture App does not
+      require account registration, does not use third-party advertising SDKs, and does not track users
+      across apps or websites.
+    </p>
+
+    <h2>2. Camera Permission &amp; On-Device Processing</h2>
+    <p>
+      Posture App requests access to your device's camera (<code>android.permission.CAMERA</code>)
+      solely to detect body joint positions and classify your posture (Standing or Sitting) in real time.
+    </p>
+    <ul>
+      <li>All pose detection runs <strong>strictly on your device</strong> using Google ML Kit Pose Detection.</li>
+      <li>Camera frames are processed transiently in volatile memory and discarded immediately after analysis.</li>
+      <li>No photos, videos, body landmark coordinates, or biometric identifiers are ever recorded, saved to device storage, or transmitted off your device.</li>
+      <li>You can revoke camera access at any time in your Android device's Settings.</li>
+    </ul>
+
+    <h2>3. Data Sharing &amp; Third Parties</h2>
+    <p>
+      Because Posture App processes all data locally and collects no personal information, no user data
+      is shared with third parties.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      Posture App does not knowingly collect personal information from anyone, including children under
+      the age of 13.
+    </p>
+
+    <h2>5. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be posted on this page with
+      an updated effective date.
+    </p>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact us at:
+      <strong>support@yourdomain.com</strong> (replace with your developer support email before publishing).
+    </p>
+  </main>
+</body>
+</html>
